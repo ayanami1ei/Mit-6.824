@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+    "single_kv",
+]
+
+[patch.crates-io]
+single_kv = { path = "single_kv" }
